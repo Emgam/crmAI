@@ -1,0 +1,15 @@
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\bin\Debug\net8.0\CrmAI.Application.deps.json
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\bin\Debug\net8.0\CrmAI.Application.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\bin\Debug\net8.0\CrmAI.Application.pdb
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\bin\Debug\net8.0\CrmAI.Domain.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\bin\Debug\net8.0\CrmAI.Domain.pdb
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\CrmAI.Application.csproj.AssemblyReference.cache
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\CrmAI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\CrmAI.Application.AssemblyInfoInputs.cache
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\CrmAI.Application.AssemblyInfo.cs
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\CrmAI.Application.csproj.CoreCompileInputs.cache
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\CrmAI.Ap.E301BBDD.Up2Date
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\CrmAI.Application.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\refint\CrmAI.Application.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\CrmAI.Application.pdb
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Application\obj\Debug\net8.0\ref\CrmAI.Application.dll

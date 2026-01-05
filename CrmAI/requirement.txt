@@ -1,0 +1,7 @@
+sentence-transformers
+torch
+numpy
+scikit-learn
+spacy
+sumy
+nltk

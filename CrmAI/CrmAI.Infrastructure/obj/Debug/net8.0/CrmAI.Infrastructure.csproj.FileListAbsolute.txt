@@ -1,0 +1,17 @@
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\bin\Debug\net8.0\CrmAI.Infrastructure.deps.json
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\bin\Debug\net8.0\CrmAI.Infrastructure.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\bin\Debug\net8.0\CrmAI.Infrastructure.pdb
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\bin\Debug\net8.0\CrmAI.Application.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\bin\Debug\net8.0\CrmAI.Domain.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\bin\Debug\net8.0\CrmAI.Application.pdb
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\bin\Debug\net8.0\CrmAI.Domain.pdb
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\CrmAI.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\CrmAI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\CrmAI.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\CrmAI.Infrastructure.AssemblyInfo.cs
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\CrmAI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\CrmAI.In.2C4C3242.Up2Date
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\CrmAI.Infrastructure.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\refint\CrmAI.Infrastructure.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\CrmAI.Infrastructure.pdb
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Infrastructure\obj\Debug\net8.0\ref\CrmAI.Infrastructure.dll

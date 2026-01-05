@@ -1,0 +1,12 @@
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\obj\Debug\net8.0\CrmAI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\obj\Debug\net8.0\CrmAI.Domain.AssemblyInfoInputs.cache
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\obj\Debug\net8.0\CrmAI.Domain.AssemblyInfo.cs
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\obj\Debug\net8.0\CrmAI.Domain.csproj.CoreCompileInputs.cache
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\bin\Debug\net8.0\CrmAI.Domain.deps.json
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\bin\Debug\net8.0\CrmAI.Domain.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\bin\Debug\net8.0\CrmAI.Domain.pdb
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\obj\Debug\net8.0\CrmAI.Domain.csproj.AssemblyReference.cache
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\obj\Debug\net8.0\CrmAI.Domain.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\obj\Debug\net8.0\refint\CrmAI.Domain.dll
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\obj\Debug\net8.0\CrmAI.Domain.pdb
+C:\Users\pc\Documents\crmAI.net\CrmAI\CrmAI.Domain\obj\Debug\net8.0\ref\CrmAI.Domain.dll

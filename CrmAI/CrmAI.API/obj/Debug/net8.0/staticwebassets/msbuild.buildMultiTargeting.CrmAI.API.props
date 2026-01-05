@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\CrmAI.API.props" />
+</Project>

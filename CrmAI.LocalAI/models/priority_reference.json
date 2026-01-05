@@ -1,0 +1,38 @@
+{
+    "High": [
+        "budget approved and ready to buy",
+        "urgent requirement need demo immediately",
+        "decision maker wants to sign contract",
+        "enterprise rollout planned this month",
+        "ready to purchase within days",
+        "CEO requested immediate meeting",
+        "large-scale implementation scheduled",
+        "contract negotiation ongoing",
+        "final approval received from management",
+        "ready for immediate onboarding"
+    ],
+    "Medium": [
+        "interested but budget not approved",
+        "evaluating vendors for next quarter",
+        "needs internal approval",
+        "looking for general information",
+        "considering options for future purchase",
+        "requires more data before decision",
+        "team discussion needed before next step",
+        "requesting trial or demo before approval",
+        "planning budget allocation for next fiscal year",
+        "wanting feedback from stakeholders"
+    ],
+    "Low": [
+        "just browsing",
+        "student inquiry",
+        "no purchase intention",
+        "random question",
+        "exploring options casually",
+        "learning about available solutions",
+        "general research or study",
+        "spam or promotional message",
+        "checking for information only",
+        "not a client lead"
+    ]
+}
