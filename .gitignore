@@ -1,0 +1,15 @@
+# React / Node
+node_modules/
+dist/
+
+# Python
+venv/
+__pycache__/
+
+# Environment files
+.env
+
+# Visual Studio
+bin/
+obj/
+.vs/
